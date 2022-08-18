@@ -9,8 +9,8 @@
 |Vladimir Alexander Yirsa Aperador|v.yirsa@uniandes.edu.co|
 | Juan Sebastian Sanchez L. | js.sanchezl12@uniandes.edu.co     |
 
-#### [Canvan](https://miro.com/app/board/uXjVPeNbqh8=/?share_link_id=986979198573){:target="_blank"}
-#### [Historias de Usuario](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Historias-de-Usuario){:target="_blank"}
+#### [Canvan](https://miro.com/app/board/uXjVPeNbqh8=/?share_link_id=986979198573)
+#### [Historias de Usuario](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Historias-de-Usuario)
 
 
 
