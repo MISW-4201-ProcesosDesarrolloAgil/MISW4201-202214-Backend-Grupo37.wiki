@@ -4,9 +4,9 @@
 
 |ROL|
 |---------------------------|-----------------------------------|
-|Administrador|
-|Apostador|
-|Competidor|
+|Administrador.|
+|Apostador.|
+|Competidor.|
 
 |ID| Descripcion|
 |---------------------------|-----------------------------------|
