@@ -1,7 +1,5 @@
 ## [Home](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki)
 
-[Plantilla](https://miro.com/app/board/o9J_lQKbLXc=/)
-
 Mapeo de HUs Unificado
 
 ## Historias de Usuario sin refinar
