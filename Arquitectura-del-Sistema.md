@@ -1,9 +1,9 @@
 # Arquitectura del Sistema
 
-Se define como equipo que solo el líder de desarrollo se encargará de la creación, la manipulación y la gestión de las ramas
+Se define como equipo que solo el líder de desarrollo se encargará de la creación, la manipulación y la gestión de las ramas,
  para esto se deberá crear la rama. 
  
-|Tipo|Descripcion|
+|Rama|Descripcion|
 |-------------|---------------|
 | desarrollo | rama donde se integrará todo antes de pasar a trunk.|
 |trunk| rama que contiene los desarrollos de PDN.|
