@@ -2,7 +2,9 @@
 
 Se define como equipo que solo el líder de desarrollo se encargará de la creación, la manipulación y la gestión de las ramas,
  para esto se deberán crear las ramas. 
- 
+
+[Flujo de Trabajo](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Flujo-de-Trabajo )
+
 |Rama|Descripcion|
 |-------------|---------------|
 | desarrollo | rama donde se integrará todo antes de pasar a trunk.|
