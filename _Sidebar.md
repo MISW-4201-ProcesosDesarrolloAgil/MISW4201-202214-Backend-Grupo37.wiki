@@ -1,2 +1,6 @@
 # [Home](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki)
 # [Vision del Proyecto](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Visi%C3%B3n-del-Proyecto)
+# [Requerimientos](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Requerimientos)
+# [Arquitectura del Sistema](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Arquitectura-del-Sistema)
+# [Documentación para Usuarios](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Documentaci%C3%B3n-para-Usuarios)
+# [Seguimiento y Control](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki/Seguimiento-y-Control)
