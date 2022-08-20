@@ -1,10 +1,22 @@
 ## [Home](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki)
 
+## Mapeo de HUs
+
+[Plantilla](https://miro.com/app/board/o9J_lQKbLXc=/)
+
+* [Andres](https://miro.com/app/board/uXjVPdtuCEA=/)
+* David
+* Alexander
+* Juan Sebastian
+
+
 ## Historias de Usuario
 
 |ROL|
-|---------------------------|-----------------------------------|
-|Administrador.|Apostador.|Competidor.|
+|---------------------------|
+|Administrador|
+|Apostador|
+|Competidor|
 
 |ID| Descripcion|
 |---------------------------|-----------------------------------|
