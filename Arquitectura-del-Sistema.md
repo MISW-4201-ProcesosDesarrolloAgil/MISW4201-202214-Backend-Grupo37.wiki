@@ -1,7 +1,7 @@
 # Arquitectura del Sistema
 
 Se define como equipo que solo el líder de desarrollo se encargará de la creación, la manipulación y la gestión de las ramas,
- para esto se deberá crear la rama. 
+ para esto se deberán crear las ramas. 
  
 |Rama|Descripcion|
 |-------------|---------------|
