@@ -7,7 +7,7 @@
 * [Andres](https://miro.com/app/board/uXjVPdtuCEA=/)
 * David
 * Alexander
-* Juan Sebastian
+* [Juan Sebastian](https://miro.com/app/board/uXjVPdyWTEM=/?share_link_id=96625355842)
 
 
 ## Historias de Usuario
