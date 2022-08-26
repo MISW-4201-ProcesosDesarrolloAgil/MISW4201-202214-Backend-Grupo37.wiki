@@ -53,3 +53,10 @@ La primera fase de este proyecto será realizar la migración de todas las carac
 |ID|Tipo|Cambio|Impacto|Decision|
 |----|---|-----|-------|--------|
 |C1| | | | |
+
+
+### Estructura de Arquitectura General
+- [Arquitectura - Inicial](https://uniandes-my.sharepoint.com/:w:/g/personal/js_sanchezl12_uniandes_edu_co/EVgYcX9s1_5NoD-JtZ-h-yEBABYwusHSnbG9ZnmhyO9SQA?e=Izhc7m)
+- Arquitectura - Sprint 1
+- Arquitectura - Sprint 2
+- Arquitectura - Sprint 3
