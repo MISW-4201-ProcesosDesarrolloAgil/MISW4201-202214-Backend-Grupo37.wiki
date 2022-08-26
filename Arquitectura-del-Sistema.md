@@ -29,7 +29,7 @@ El objetivo principal de este proyecto es la migración o la transferencia tecno
 La primera fase de este proyecto será realizar la migración de todas las características de la plataforma de escritorio a la plataforma web, agregando la posibilidad de apostar a eventos deportivos tipo marcador. 
 
 ### Requerimientos 
-
+#### [Historias de Usuario](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/issues)
 #### Requerimientos Funcionales
 - El sistema permitirá al usuario administrador ver una pantalla principal con la descripción de “E-porra”. 
 - El sistema permitirá al usuario administrador ver un listado de eventos deportivos que tiene registrados. 
@@ -48,4 +48,8 @@ La primera fase de este proyecto será realizar la migración de todas las carac
 - La documentación del sistema debe estar en la wiki de Github. 
 - La gestión del proyecto del sistema debe estar en Jira. 
 
-#### [Historias de Usuario](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/issues)
+### Control de Cambios
+
+|ID|Tipo|Cambio|Impacto|Decision|
+|----|---|-----|-------|--------|
+|C1| | | | |
