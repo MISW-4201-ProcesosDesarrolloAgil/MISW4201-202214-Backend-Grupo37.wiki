@@ -36,7 +36,6 @@
 |MDT-28|Yo como usuario Apostador quiero poder eliminar una apuesta realizada con anterioridad y que ya se haya cobrado o pagado para evitar tener información innecesaria en mi cuenta.|
 |MDT-29|Yo como apostador quiero ver el listado de todas las apuestas realizadas por mi para poder contar con un historial que me permita realizar mejores apuestas.|
 |MDT-30||
-|MDT-31||
 |MDT-32||
 |MDT-33|Como administrador quiero tener la opción de terminar un evento para poder finalizar todas las apuestas realizadas.|
 |MDT-35||
@@ -51,3 +50,4 @@
 |MDT-78|Yo como usuario apostador quiero que la aplicación cuente con la funcionalidad de notificaciones por medio de Correo electrónico, para poder ser informado en caso de ganar o perder dinero.|
 |MDT-79|Yo como usuario Apostador quiero que la aplicación web cuenta con la posibilidad de cambiar mi in formación Bancaria (No. cuenta, Tipo cuenta, Entidad) para poder cambiar cuenta en caso de presentarse un fraude o bloqueo de mi cuenta.|
 
+### [Detalle de Historias](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/issues/MDT-1?jql=project%20%3D%20%22MDT%22%20AND%20type%20%3D%20%22Story%22%20ORDER%20BY%20issuekey%20ASC%2C%20created%20DESC)
