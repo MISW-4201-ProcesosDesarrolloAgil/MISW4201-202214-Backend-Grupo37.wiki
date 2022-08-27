@@ -1,6 +1,10 @@
 ## [Home](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo37/wiki)
 
+##  Definición de reglas de negocio
+
 ## Historias de Usuario 
+
+### [Detalle de Historias](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/issues/MDT-1?jql=project%20%3D%20%22MDT%22%20AND%20type%20%3D%20%22Story%22%20ORDER%20BY%20issuekey%20ASC%2C%20created%20DESC)
 
 |ROL|
 |---------------------------|
@@ -50,4 +54,5 @@
 |MDT-78|Yo como usuario apostador quiero que la aplicación cuente con la funcionalidad de notificaciones por medio de Correo electrónico, para poder ser informado en caso de ganar o perder dinero.|
 |MDT-79|Yo como usuario Apostador quiero que la aplicación web cuenta con la posibilidad de cambiar mi in formación Bancaria (No. cuenta, Tipo cuenta, Entidad) para poder cambiar cuenta en caso de presentarse un fraude o bloqueo de mi cuenta.|
 
-### [Detalle de Historias](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/issues/MDT-1?jql=project%20%3D%20%22MDT%22%20AND%20type%20%3D%20%22Story%22%20ORDER%20BY%20issuekey%20ASC%2C%20created%20DESC)
+## Historias de Usuario - Sprint 1
+
