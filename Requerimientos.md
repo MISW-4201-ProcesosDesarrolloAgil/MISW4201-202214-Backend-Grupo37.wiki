@@ -4,6 +4,8 @@
 
 #### El detalle de las historias de usuario con los criterios de aceptación, y el backlog del producto se encuentran en la siguiente [URL](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/boards/2/backlog?issueLimit=100)
 
+### [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ES157eN8tNJImNNQrKtmSs8BJJzDJa4LK34VY1YBe4NM3w?e=s8STGz)
+
 ### Revisión
 | Criterio      | Comentario                                        |
 |---------------|---------------------------------------------------|
