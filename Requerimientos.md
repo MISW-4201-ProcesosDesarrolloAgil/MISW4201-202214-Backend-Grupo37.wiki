@@ -54,9 +54,11 @@
 |MDT-78|Yo como usuario apostador quiero que la aplicación cuente con la funcionalidad de notificaciones por medio de Correo electrónico, para poder ser informado en caso de ganar o perder dinero.|
 |MDT-79|Yo como usuario Apostador quiero que la aplicación web cuenta con la posibilidad de cambiar mi in formación Bancaria (No. cuenta, Tipo cuenta, Entidad) para poder cambiar cuenta en caso de presentarse un fraude o bloqueo de mi cuenta.|
 
+
 ## Historia de Usuario Base
 ## Estimacion Product BackLog
 ## Calculo de Velocidad del Equipo
+## Definicion de Riesgos
 ## Alcance Sprint
 ### Historias de Usuario - Sprint 1
 
