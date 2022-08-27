@@ -20,7 +20,7 @@
 ## [Definición de Riesgos](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EcNQVSx6wopLhoH7swehXc8BnPAsjCAmEpgdIjwxxKgTeQ?e=R85wrc)
 ## Alcance Sprint
 ### Historias de Usuario - Sprint 1
-![image](https://user-images.githubusercontent.com/98674577/187042286-0319405c-475f-4f1d-986f-19d5e3231fc6.png)
+![image](https://user-images.githubusercontent.com/98674577/187043097-689724c5-8717-4ad6-a2ab-c3ce1931d1c2.png)
 
 
 
