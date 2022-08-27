@@ -8,7 +8,7 @@
 
 ## Historia de Usuario Base
 ## Calculo de Velocidad del Equipo
-## Definicion de Riesgos
+## [Definicion de Riesgos](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EcNQVSx6wopLhoH7swehXc8BnPAsjCAmEpgdIjwxxKgTeQ?e=R85wrc)
 ## Alcance Sprint
 ### Historias de Usuario - Sprint 1
 
