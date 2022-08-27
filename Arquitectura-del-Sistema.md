@@ -10,7 +10,7 @@ Se define como equipo que solo el líder de desarrollo se encargará de la creac
 |--------|-------|
 |E-Porra| Grupo 37|
 
-Integrantes
+### Integrantes
 |Nombre|Rol|
 |------|---|
 |Juan David Portilla Montealegre |Product Owner |
