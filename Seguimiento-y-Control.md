@@ -6,6 +6,7 @@
 #### Sprint Review
 #### Sprint Retrospective
 #### Daily Meeting
+* [09012022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EVJs70udfJpKjvQzXQWhFFIBKW0dTtn0ATWaHqpkd8trYg?e=1G9jwC)
 #### Burndown
 #### Informe de control
 #### Gestión de cambios
