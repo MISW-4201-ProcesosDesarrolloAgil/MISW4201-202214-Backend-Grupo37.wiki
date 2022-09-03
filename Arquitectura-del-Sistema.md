@@ -47,9 +47,9 @@ La primera fase de este proyecto será realizar la migración de todas las carac
 
 ### Control de Cambios
 
-|ID|Tipo|Cambio|Impacto|Decision|
-|----|---|-----|-------|--------|
-|C1| | | | |
+|ID|Tipo|Cambio|Impacto|Decision|Fecha|
+|----|---|-----|-------|--------|------|
+|C1| Arquitectura | Cambio en la vista de informacion | Medio | Se realizaron varios cambios en donde se tenia en cuenta el nuevo modelo de base de datos para poder manejar el aplicativo de E-Porra, ya que habian unas clases que no eran necesarias y se decisio quitar, ademas de modificar unas relaciones existentes| 2022-09-03|
 
 
 ### Estructura de Arquitectura General
