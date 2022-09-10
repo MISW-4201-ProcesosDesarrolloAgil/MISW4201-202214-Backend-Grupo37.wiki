@@ -15,7 +15,7 @@
 #### Gestión de cambios
 
 #### Retrospectiva Sprint 1
-* (https://miro.com/app/board/uXjVPY57PCU=/?share_link_id=125007332590)
+* [Ver Miro Retrospectiva](https://miro.com/app/board/uXjVPY57PCU=/?share_link_id=125007332590)
 
 ## Sprint 2
 #### Sprint Review
