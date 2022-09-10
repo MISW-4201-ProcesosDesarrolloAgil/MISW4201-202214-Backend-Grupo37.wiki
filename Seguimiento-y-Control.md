@@ -4,7 +4,6 @@
 
 ## Sprint 1
 #### Sprint Review
-#### Sprint Retrospective
 #### Daily Meeting
 * [09012022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EVJs70udfJpKjvQzXQWhFFIBKW0dTtn0ATWaHqpkd8trYg?e=1G9jwC)
 * [09032022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERmbe1epUCtFjYkPj033XjMBW7AozFHD2fCM7kXZB0LuDQ?e=xCPvNa)
