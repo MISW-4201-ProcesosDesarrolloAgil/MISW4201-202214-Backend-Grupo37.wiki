@@ -8,6 +8,8 @@
 #### Daily Meeting
 * [09012022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EVJs70udfJpKjvQzXQWhFFIBKW0dTtn0ATWaHqpkd8trYg?e=1G9jwC)
 * [09032022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERmbe1epUCtFjYkPj033XjMBW7AozFHD2fCM7kXZB0LuDQ?e=xCPvNa)
+* [09072022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EZrKxiB99IRDgzZH1kI9-_IBbGtwwhMb1aK1f3DpP4vp3A?e=0JYdf0)
+* [09092022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EVjTu7tmL6FGupLQzv5B-tIBLSxvXD85nSJQkP0v53V8LA?e=tMf4x9)
 #### Burndown
 #### Informe de control
 #### Gestión de cambios
