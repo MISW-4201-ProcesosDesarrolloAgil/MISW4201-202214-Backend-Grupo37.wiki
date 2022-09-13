@@ -15,6 +15,7 @@
 
 #### Retrospectiva Sprint 1
 * [Ver Miro Retrospectiva](https://miro.com/app/board/uXjVPY57PCU=/?share_link_id=125007332590)
+* [Ver video de la retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_portilla_uniandes_edu_co/EZqaFGZaiatHqI-ab9qYs2gBLl7E0WlIEQTlyEXCUnD0mQ?e=7tfneK)
 
 ## Sprint 2
 #### Sprint Review
