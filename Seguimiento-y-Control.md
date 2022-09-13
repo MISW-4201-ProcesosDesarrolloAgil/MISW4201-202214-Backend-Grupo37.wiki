@@ -9,7 +9,7 @@
 * [09032022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/ERmbe1epUCtFjYkPj033XjMBW7AozFHD2fCM7kXZB0LuDQ?e=xCPvNa)
 * [09072022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EZrKxiB99IRDgzZH1kI9-_IBbGtwwhMb1aK1f3DpP4vp3A?e=0JYdf0)
 * [09092022](https://uniandes-my.sharepoint.com/:v:/g/personal/js_sanchezl12_uniandes_edu_co/EVjTu7tmL6FGupLQzv5B-tIBLSxvXD85nSJQkP0v53V8LA?e=tMf4x9)
-#### Burndown
+#### [Burndown](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/boards/2/reports/sprint-retrospective?sprint=1)
 #### Informe de control
 #### Gestión de cambios
 
