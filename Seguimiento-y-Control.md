@@ -21,6 +21,8 @@
 #### Sprint Review
 #### Sprint Retrospective
 #### Daily Meeting
+* [16092022](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YjU4NDAxZTktMWFmNi00Nzk5LTljN2QtMTY0YWJlZDIxZGMz%40thread.v2/0?context=%7b%22Tid%22%3a%22daa4d0ab-0563-4108-9916-441c45c84ae9%22%2c%22Oid%22%3a%228552267f-e0ba-4084-85bb-e5601ea7445d%22%7d)
+* [19092022](https://uniandes-my.sharepoint.com/personal/js_sanchezl12_uniandes_edu_co/_layouts/15/onedrive.aspx?FolderCTID=0x012000B5443C8B9621614FBFAF7DCD574CEF4A&id=%2Fpersonal%2Fjs%5Fsanchezl12%5Funiandes%5Fedu%5Fco%2FDocuments%2FCICLOS%2FCiclo%203%2FProcesos%20de%20Desarrollo%20%C3%81gil%2FGRUPO%20%2D%20PROCESOS%20DESARROLLO%20A%2FDailys%2F19092022%2Emp4&parent=%2Fpersonal%2Fjs%5Fsanchezl12%5Funiandes%5Fedu%5Fco%2FDocuments%2FCICLOS%2FCiclo%203%2FProcesos%20de%20Desarrollo%20%C3%81gil%2FGRUPO%20%2D%20PROCESOS%20DESARROLLO%20A%2FDailys)
 #### Burndown
 #### Informe de control
 #### Gestión de cambios
