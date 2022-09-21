@@ -18,7 +18,9 @@
 |ID|Titulo|Descripción|
 |--|------|-----------|
 |MDT-15|Crear cuenta en la nueva aplicación|Yo como apostador quiero que la nueva aplicación web cuente con la opción de  registrarme para poder ingresar al sistema.|
-## [Calculo de Velocidad del Equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EW7eWsCNU1FHtfIbJCvmJ7YBwKYZrcLnYkFwc77bZY8upA?e=U1GPvo)
+## Calculo de Velocidad del Equipo
+* [Sprint 1](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EW7eWsCNU1FHtfIbJCvmJ7YBwKYZrcLnYkFwc77bZY8upA?e=U1GPvo)
+* [Sprint 2](https://uniandes-my.sharepoint.com/:x:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Calculo%20de%20Velocidad%20Sprint%202.xlsx?d=w9b98baf87ba445c8b05269d95e052da8&csf=1&web=1&e=KB8Z3R)
 ## [Definición de Riesgos](https://uniandes-my.sharepoint.com/:x:/g/personal/js_sanchezl12_uniandes_edu_co/EcNQVSx6wopLhoH7swehXc8BnPAsjCAmEpgdIjwxxKgTeQ?e=R85wrc)
 ## Alcance Sprint
 ### Historias de Usuario - Sprint 1
