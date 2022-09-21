@@ -25,6 +25,10 @@
 ## Alcance Sprint
 ### Historias de Usuario - Sprint 1
 ![image](https://user-images.githubusercontent.com/98674577/187043097-689724c5-8717-4ad6-a2ab-c3ce1931d1c2.png)
+### Historias de Usuario - Sprint 2
+![image](https://user-images.githubusercontent.com/98674577/191388415-3d33cd81-f069-4cf4-b5f5-ba843d590d38.png)
+
+
 
 
 
