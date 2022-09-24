@@ -30,6 +30,7 @@
 * [23092022](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Daily%20numero%208.mp4?csf=1&web=1&e=dnT2vV)
 #### Burndown
 #### Informe de control
+* [Calculo de la velocidad sprint 2](https://uniandes-my.sharepoint.com/:x:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Calculo%20de%20Velocidad%20Sprint%202.xlsx?d=w9b98baf87ba445c8b05269d95e052da8&csf=1&web=1&e=8fjRqE)
 #### Gestión de cambios
 
 ## Sprint 3
