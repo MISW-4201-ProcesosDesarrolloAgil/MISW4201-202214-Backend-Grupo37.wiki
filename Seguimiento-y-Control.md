@@ -18,7 +18,10 @@
 * [Ver video de la retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_portilla_uniandes_edu_co/EZqaFGZaiatHqI-ab9qYs2gBLl7E0WlIEQTlyEXCUnD0mQ?e=7tfneK)
 
 ## Sprint 2
+
+
 #### Sprint Review
+* [Video para review](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Video%20para%20review.mp4?csf=1&web=1&e=P5UNkD)
 #### Sprint Retrospective
 #### Daily Meeting
 * [16092022](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YjU4NDAxZTktMWFmNi00Nzk5LTljN2QtMTY0YWJlZDIxZGMz%40thread.v2/0?context=%7b%22Tid%22%3a%22daa4d0ab-0563-4108-9916-441c45c84ae9%22%2c%22Oid%22%3a%228552267f-e0ba-4084-85bb-e5601ea7445d%22%7d)
