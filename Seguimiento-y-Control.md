@@ -24,13 +24,15 @@
 #### Sprint Review
 * [Video para review](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Video%20para%20review.mp4?csf=1&web=1&e=P5UNkD)
 #### Sprint Retrospective
-[Video de la restrospectiva](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/[Retrospectiva.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Retrospectiva.mp4?csf=1&web=1&e=hf4YxR)?csf=1&web=1&e=hf4YxR)
+* [Video de la restrospectiva](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/[Retrospectiva.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Retrospectiva.mp4?csf=1&web=1&e=xTW8ay)?csf=1&web=1&e=xTW8ay)
+* [Miro de la retrospectiva](https://miro.com/app/board/uXjVPTDpFDs=/?share_link_id=282025625974)
 #### Daily Meeting
-* [16092022](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YjU4NDAxZTktMWFmNi00Nzk5LTljN2QtMTY0YWJlZDIxZGMz%40thread.v2/0?context=%7b%22Tid%22%3a%22daa4d0ab-0563-4108-9916-441c45c84ae9%22%2c%22Oid%22%3a%228552267f-e0ba-4084-85bb-e5601ea7445d%22%7d)
+* [16092022](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Daily%20numero%205.mp4?csf=1&web=1&e=eG3igW)
 * [19092022](https://uniandes-my.sharepoint.com/personal/js_sanchezl12_uniandes_edu_co/_layouts/15/onedrive.aspx?FolderCTID=0x012000B5443C8B9621614FBFAF7DCD574CEF4A&id=%2Fpersonal%2Fjs%5Fsanchezl12%5Funiandes%5Fedu%5Fco%2FDocuments%2FCICLOS%2FCiclo%203%2FProcesos%20de%20Desarrollo%20%C3%81gil%2FGRUPO%20%2D%20PROCESOS%20DESARROLLO%20A%2FDailys%2F19092022%2Emp4&parent=%2Fpersonal%2Fjs%5Fsanchezl12%5Funiandes%5Fedu%5Fco%2FDocuments%2FCICLOS%2FCiclo%203%2FProcesos%20de%20Desarrollo%20%C3%81gil%2FGRUPO%20%2D%20PROCESOS%20DESARROLLO%20A%2FDailys)
 * [22092022](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Daily%20numero%207.mp4?csf=1&web=1&e=7SrGqy)
 * [23092022](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Daily%20numero%208.mp4?csf=1&web=1&e=dnT2vV)
 #### Burndown
+[Ver reporte de sprint en Jira](https://misodreamteam.atlassian.net/jira/software/c/projects/MDT/boards/2/reports/sprint-retrospective?sprint=3)
 #### Informe de control
 * [Calculo de la velocidad sprint 2](https://uniandes-my.sharepoint.com/:x:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Calculo%20de%20Velocidad%20Sprint%202.xlsx?d=w9b98baf87ba445c8b05269d95e052da8&csf=1&web=1&e=8fjRqE)
 #### Gestión de cambios
