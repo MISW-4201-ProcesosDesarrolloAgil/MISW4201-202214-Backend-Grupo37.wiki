@@ -20,7 +20,8 @@
 
 ## Sprint 2
 
-
+#### Presentación code smells
+* [Presentación code smells](https://uniandes-my.sharepoint.com/:p:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Code%20smells.pptx?d=wc5a2dec672634e1c9c2ea66e2bf959e2&csf=1&web=1&e=HdrkKZ)
 #### Sprint Review
 * [Video para review](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Video%20para%20review.mp4?csf=1&web=1&e=P5UNkD)
 #### Sprint Retrospective
