@@ -24,6 +24,11 @@
 * [Presentación code smells](https://uniandes-my.sharepoint.com/:p:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Code%20smells.pptx?d=wc5a2dec672634e1c9c2ea66e2bf959e2&csf=1&web=1&e=HdrkKZ)
 #### Sprint Review
 * [Video para review](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Dailys/Video%20para%20review.mp4?csf=1&web=1&e=P5UNkD)
+
+* [Review](https://uniandes-edu-co.zoom.us/rec/share/KSpso0WKzmvWT97dp-oOuU1-vSIJl7_mkl2llebVTvdeK5Oi0bUduWUcpzlt_jKu.pB-E2cdoNzAwx5lU?startTime=1664115543000)
+
+
+
 #### Sprint Retrospective
 * [Video de la restrospectiva](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/[Retrospectiva.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/js_sanchezl12_uniandes_edu_co/Documents/CICLOS/Ciclo%203/Procesos%20de%20Desarrollo%20%C3%81gil/GRUPO%20-%20PROCESOS%20DESARROLLO%20A/Retrospectiva.mp4?csf=1&web=1&e=xTW8ay)?csf=1&web=1&e=xTW8ay)
 * [Miro de la retrospectiva](https://miro.com/app/board/uXjVPTDpFDs=/?share_link_id=282025625974)
